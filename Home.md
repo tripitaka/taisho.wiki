@@ -8,3 +8,4 @@ Gāthā for opening a sūtra:
 >     Wishing to fathom the Tathāgata’s true meaning.
 
 * [T. 253: Longer Prajñāpāramitā Hṛdaya Sūtra](https://github.com/tripitaka/taisho/wiki/T.-253:-Longer-Praj%C3%B1%C4%81p%C4%81ramit%C4%81-H%E1%B9%9Bdaya-S%C5%ABtra)
+* [T. 366: Shorter Sukhāvatīvyūha Sūtra](https://github.com/tripitaka/taisho/wiki/T.-366:-Shorter-Sukh%C4%81vat%C4%ABvy%C5%ABha-S%C5%ABtra)
