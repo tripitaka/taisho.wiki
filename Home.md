@@ -7,3 +7,4 @@ Gāthā for opening a sūtra:
 >     I now perceive, hear, obtain, accept, and uphold,
 >     Wishing to fathom the Tathāgata’s true meaning.
 
+* [T. 253: Longer Prajñāpāramitā Hṛdaya Sūtra](https://github.com/tripitaka/taisho/wiki/T.-253:-Longer-Praj%C3%B1%C4%81p%C4%81ramit%C4%81-H%E1%B9%9Bdaya-S%C5%ABtra)
